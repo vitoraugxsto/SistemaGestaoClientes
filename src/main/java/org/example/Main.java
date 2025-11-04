@@ -1,13 +1,17 @@
 public static void main (String[] args){
-    Clientes cliente = new Clientes("Vitor", "49452101873", "1291870209", "vitor@mail.com");
-    System.out.println(cliente.toString());
+    //Declarando o primeiro cliente
+    Clientes cliente = new Clientes("Vitor", "1111111111", "12999789080", "vitor@mail.com");
+    // System.out.println(cliente.toString());
 
+    //testando a alteração de email
     cliente.setEmail("vitao@mail.com");
-    System.out.println(cliente.toString());
+    // System.out.println(cliente.toString());
 
+    //Declarando o primeiro serviço
     Servicos servico = new Servicos("Formatação", 80);
-    System.out.println(servico.toString());
+    // System.out.println(servico.toString());
 
+    //Criando a primeira OS de teste
     OrdemServico os = new OrdemServico(1, cliente, servico);
 
     System.out.println(os.toString());
