@@ -42,3 +42,12 @@ build/
 *.iml
 target/
 
+# Ignorar configurações do IntelliJ IDEA
+.idea/
+
+# Ignorar a pasta de build do Maven
+target/
+
+# Ignorar arquivos de log
+*.log
+
