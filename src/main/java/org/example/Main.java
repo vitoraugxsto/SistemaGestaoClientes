@@ -1,6 +1,6 @@
 public static void main (String[] args){
     //Declarando o primeiro cliente
-    Clientes cliente = new Clientes("Vitor", "1111111111", "12999789080", "vitor@mail.com");
+    Clientes cliente = new Clientes("Vitor", "1111111111", "11-1111-1111", "vitor@mail.com");
     // System.out.println(cliente.toString());
 
     //testando a alteração de email
